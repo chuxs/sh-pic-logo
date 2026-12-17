@@ -1,0 +1,1 @@
+# sh-pic-logo
